@@ -58,33 +58,10 @@
 
 ---
 
-## 🚀 Featured Projects
-
-<table>
-  <tr>
-    <td width="50%">
-      <h3 align="center">🌐 Developers Hub</h3>
-      <p align="center">A collaborative platform built for web developers to share code, resources, and showcase projects.</p>
-      <p align="center">
-        <a href="https://github.com/TheMaryamIsmail/Final-Project--Developers-Hub"><b>View Repository »</b></a>
-      </p>
-    </td>
-    <td width="50%">
-      <h3 align="center">💳 Student Flip Card UI</h3>
-      <p align="center">An interactive CSS 3D-card interface featuring modern glassmorphism styling and seamless animations.</p>
-      <p align="center">
-        <a href="https://github.com/TheMaryamIsmail/student-flip-card"><b>View Repository »</b></a>
-      </p>
-    </td>
-  </tr>
-</table>
-
----
-
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=TheMaryamIsmail&show_icons=true&theme=cyan&hide_border=true&count_private=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api username=TheMaryamIsmail&show_icons=true&theme=cyan&hide_border=true&count_private=true" width="48%" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TheMaryamIsmail&layout=compact&theme=cyan&hide_border=true" width="48%" />
 </div>
 
