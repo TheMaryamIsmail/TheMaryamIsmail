@@ -58,13 +58,6 @@
 
 ---
 
-## 📊 GitHub Analytics
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api username=TheMaryamIsmail&show_icons=true&theme=cyan&hide_border=true&count_private=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TheMaryamIsmail&layout=compact&theme=cyan&hide_border=true" width="48%" />
-</div>
-
 <br />
 
 <div align="center">
